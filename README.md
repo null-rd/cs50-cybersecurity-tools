@@ -81,6 +81,6 @@ privcheck.sh https://exemplo.com --md privacidade.md
 
 ## Autor
 
-**null_rd** — NullSec Labs · [null-rd.github.io](https://null-rd.github.io) · [github.com/null-rd](https://github.com/null-rd)
+**null_rd** — NullSec Labs · [null-rd.github.io](https://null-rd.github.io) · [GitHub](https://github.com/null-rd) · [LinkedIn](https://www.linkedin.com/in/null-rd) · [YouTube](https://www.youtube.com/@NullRd-v6b) · [Instagram](https://www.instagram.com/null_rdsec)
 
 Feito durante o CS50 Cybersecurity de Harvard. Teste só com autorização e reporte vulnerabilidades de forma responsável.
